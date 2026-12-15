@@ -5,12 +5,26 @@ Skills para Claude Code e Codex.
 ## Instalar
 
 ```bash
-gh repo clone aleksanderpalamar/my_skills
-cd my_skills
-./instalar.sh
+curl -fsSL https://raw.githubusercontent.com/aleksanderpalamar/my_skills/main/instalar.sh | bash
 ```
 
-Copia as skills para `~/.claude/skills` e `~/.agents/skills`. Uma skill já instalada com conteúdo diferente é mantida; para trocar pela versão do repositório, use `./instalar.sh --substituir`, que apaga a versão local.
+Copia as skills para `~/.claude/skills` e `~/.agents/skills`. Requer `bash`, `curl` e `tar`.
+
+Uma skill já instalada com conteúdo diferente é mantida. Para trocar pela versão do repositório, o que apaga a versão local:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/aleksanderpalamar/my_skills/main/instalar.sh | bash -s -- --substituir
+```
+
+Para ler o script antes de executar:
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/aleksanderpalamar/my_skills/main/instalar.sh
+less instalar.sh
+bash instalar.sh
+```
+
+Dentro de um clone do repositório, `./instalar.sh` usa os arquivos locais.
 
 ## Skills
 
