@@ -1,0 +1,23 @@
+["actions/checkout"]
+tag = "v6.1.0"
+sha = "d23441a48e516b6c34aea4fa41551a30e30af803"
+
+["actions/cache"]
+tag = "v5.1.0"
+sha = "caa296126883cff596d87d8935842f9db880ef25"
+
+["actions/setup-node"]
+tag = "v7.2.0"
+sha = "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
+
+["actions/setup-python"]
+tag = "v7.1.0"
+sha = "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+
+["actions/setup-go"]
+tag = "v7.1.0"
+sha = "d8cbb8045d7f43706b9177cceb36c1f91a6644d5"
+
+["github/codeql-action"]
+tag = "v4.39.6"
+sha = "819595899d1cfe1cc8699600736abce75d59edb3"
