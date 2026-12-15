@@ -33,3 +33,7 @@ Copia as skills para `~/.claude/skills` e `~/.agents/skills`. Uma skill já inst
 | `pacote-teste` | Gera um pacote local numerado para o usuário instalar e testar antes do merge ou da release, combinando branches quando preciso, com CPU e memória limitadas, checksums, roteiro de teste, comando de instalação e limpeza no final |
 | `resolver-apontamentos` | Resolve os apontamentos de revisão de um PR (Codex, bot ou pessoa) do começo ao fim - lê as conversas abertas, confere se cada uma procede, corrige com teste, commita no próprio PR, responde e marca como resolvida |
 | `retomar-contexto` | Recupera o estado real de um projeto no começo de uma sessão ou passa o trabalho de um agente para outro (Claude Code e Codex), usando Note.md, memórias e o Git |
+
+## Licença
+
+[MIT](LICENSE)
