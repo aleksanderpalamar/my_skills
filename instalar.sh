@@ -2,6 +2,7 @@
 set -euo pipefail
 
 archive_url="https://github.com/aleksanderpalamar/my_skills/archive/refs/heads/main.tar.gz"
+script="${BASH_SOURCE[0]:-}"
 workdir=""
 
 cleanup() {
@@ -32,7 +33,7 @@ install_skill() {
 }
 
 main() {
-  local mode="${1:-}" script="${BASH_SOURCE[0]:-}" source_dir root skill
+  local mode="${1:-}" source_dir root skill
   [[ -z "$mode" || "$mode" == --substituir ]] || { echo "Opção inválida: $mode. Use --substituir ou nenhuma." >&2; exit 2; }
   trap cleanup EXIT
 
